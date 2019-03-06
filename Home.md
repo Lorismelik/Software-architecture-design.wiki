@@ -1,1 +1,1 @@
-Welcome to the Software-architecture-design wiki!
+Welcome to the Software architecture design wiki!
