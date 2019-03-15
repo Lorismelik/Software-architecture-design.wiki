@@ -1,1 +1,1 @@
-Welcome to the Software architecture design course project wiki!
+Курсовой проект по дисциплине "Проектирование архитектур программного обеспечения", 2019.
